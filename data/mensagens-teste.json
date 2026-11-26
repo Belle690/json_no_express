@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "usuario": "Ana",
+    "texto": "Olá, pessoal!"
+  },
+  {
+    "id": 2,
+    "usuario": "Pedro",
+    "texto": "Tudo bem?"
+  }
+]
